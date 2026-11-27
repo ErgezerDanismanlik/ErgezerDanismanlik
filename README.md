@@ -1,16 +1,28 @@
-## Hi there 👋
+<p align="center">
+  <a href="https://ergezer.net"><img src="https://ergezer.net/wp-content/plugins/ergezer-site/core/assets/logo.png" alt="Ergezer Danışmanlık" width="220"></a>
+</p>
 
-<!--
-**ErgezerDanismanlik/ErgezerDanismanlik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Ergezer Danışmanlık</h1>
+<p align="center"><em>Yön olmadan, hız olmaz.</em></p>
 
-Here are some ideas to get you started:
+İstanbul merkezli pazarlama ve dijital büyüme danışmanlığı. KOBİ'lerin doğru stratejiyle daha hızlı büyümesine yardım ediyoruz.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Hizmetlerimiz
+
+- KOBİ pazarlama danışmanlığı
+- Web sitesi tasarımı
+- GEO ve yapay zekâ görünürlüğü
+- Sosyal medya yönetimi
+- Strateji ve planlama
+- Marka ve konumlandırma
+- Reklam ve dijital pazarlama
+- Pazarlama süreçleri ve ekip organizasyonu
+- Eğitim ve mentorluk
+
+## İletişim
+
+🌐 [ergezer.net](https://ergezer.net)<br>
+✉️ [info@ergezer.net](mailto:info@ergezer.net)<br>
+📞 +90 850 255 02 97
+
+[LinkedIn](https://linkedin.com/company/ergezeragency) · [Instagram](https://instagram.com/ergezeragency) · [X](https://x.com/ergezeragency) · [Facebook](https://facebook.com/ergezeragency) · [Pinterest](https://tr.pinterest.com/ergezeragency/)
